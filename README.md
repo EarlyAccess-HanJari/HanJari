@@ -1,6 +1,6 @@
 <div align="center">
 
-![image](https://github.com/user-attachments/assets/1234abcd-5678-efgh-9012-ijklmnopqrst)
+<img src="banner.png" alt="한자리 - 지금 오는 마을버스, 탈 수 있을까?" width="720">
 
 <br>
 
