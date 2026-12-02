@@ -184,7 +184,7 @@ test("fresh estimated count remains visible while boarding prediction is held", 
   await page.goto("/");
   await page.getByTestId("stop-jr03-23").click();
   await expect(page.getByTestId("loads")).toContainText("약 22명");
-  await expect(page.getByTestId("loads")).toContainText("추정");
+  await expect(page.getByTestId("loads")).toContainText("카드 집계");
   await expect(page.getByTestId("result")).not.toContainText(/\d+%/);
 });
 
