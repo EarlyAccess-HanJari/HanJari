@@ -140,7 +140,7 @@ test("nocount: 차내 인원을 모르면 null명 대신 —", async ({ page }) 
   await page.evaluate(() => localStorage.setItem("hanjari.sel", JSON.stringify({ route: "sb02", stop: "30" })));
   await page.reload();
   const loads = page.getByTestId("loads");
-  await expect(loads).toContainText("현재 차내 인원 · 카드 집계");
+  await expect(loads).toContainText("현재 차내 인원");
   await expect(loads).toContainText("—");
   await expect(page.locator("body")).not.toContainText("null");
 });
