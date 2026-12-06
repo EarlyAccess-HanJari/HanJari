@@ -5,9 +5,9 @@ import s from "./LoadCompare.module.css";
 function Layout({ now, pred }: { now: string; pred: string }) {
   return (
     <div className={s.wrap} data-testid="loads">
-      <div className={s.col}><span className={s.k}>현재 차내 인원 · 추정</span><span className={s.v}>{now}</span></div>
+      <div className={s.col}><span className={s.k}>현재 차내 인원</span><span className={s.v}>{now}</span></div>
       <div className={s.sep} aria-hidden="true" />
-      <div className={s.col}><span className={s.k}>도착 시 차내 인원</span><span className={`${s.v} ${s.em}`}>{pred}</span></div>
+      <div className={s.col}><span className={s.k}>도착 시 예상 인원</span><span className={`${s.v} ${s.em}`}>{pred}</span></div>
     </div>
   );
 }
